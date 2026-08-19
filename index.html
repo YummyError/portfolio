@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Apta</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    
+    <nav>
+        <div class="logo-container">
+            <div class="logo-icon-box">
+                <i class="fa-solid fa-code"></i>
+            </div>
+            <div class="logo">Apta</div>
+        </div>
+        <div class="nav-right">
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skill</a>
+                <a href="#projects">Project</a>
+                <a href="#contact">Contact</a>
+            </div>
+            
+            <div class="theme-switch-wrapper">
+                <label class="theme-switch" for="theme-toggle">
+                    <input type="checkbox" id="theme-toggle" />
+                    <div class="slider">
+                        <i class="fa-solid fa-sun sun-icon"></i>
+                        <i class="fa-solid fa-moon moon-icon"></i>
+                    </div>
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero page-white" id="home">
+        <div class="hero-content reveal">
+            <div class="subtitle"><i class="fa-solid fa-sparkles"></i> Frontend & Mobile Developer</div>
+            <h1>Merancang <br><span class="text-gradient">Pengalaman Digital</span><br> yang Menawan.</h1>
+            <p>Saya menggabungkan estetika desain tingkat tinggi dengan performa kode modern untuk membangun antarmuka digital yang memukau, interaktif, dan berpusat pada kenyamanan pengguna.</p>
+            
+            <div class="hero-cta">
+                <a href="#skills" class="btn btn-primary">Eksplorasi Keahlian</a>
+                <a href="#contact" class="btn btn-secondary">Mari Berdiskusi <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="stats-container">
+                <div class="stat-item">
+                    <h3>3+</h3>
+                    <p>Tahun Pengalaman</p>
+                </div>
+                <div class="stat-item">
+                    <h3>???</h3>
+                    <p>Proyek Selesai</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image reveal" style="transition-delay: 0.2s;">
+            <div class="profile-wrapper">
+                <div class="profile-glow-ring"></div>
+                <img src="images/Apta_Profile.jpg" alt="Profile" class="profile-pic">
+            </div>
+            
+            <div class="floating-badge badge-1">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="22" height="22" alt="Flutter">
+                <span>Flutter Expert</span>
+            </div>
+            <div class="floating-badge badge-2">
+                <i class="fa-brands fa-figma" style="color: #F24E1E;"></i>
+                <span>UI/UX Design</span>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="page-standard">
+        <div class="section-card-luxury reveal" style="max-width: 1100px;">
+            <div class="about-grid-layout">
+                <div class="about-img-box">
+                    <img src="images/Apta_About.jpeg" alt="Tentang Saya" class="about-photo">
+                </div>
+                <div class="about-content-box">
+                    <div class="section-badge"><i class="fa-solid fa-user-shield"></i> About Me</div>
+                    <h2 class="section-title" style="font-size: 2.3rem; margin-bottom: 15px;">Tentang Saya</h2>
+                    <p class="about-simple-text" style="margin-bottom: 20px;">
+                        Halo! Saya <strong>Apta Alana Rakhananta</strong>, seorang Frontend & Mobile Developer berdedikasi tinggi yang fokus menciptakan antarmuka digital bersih, intuitif, dan nyaman digunakan.
+                    </p>
+                    <p class="about-simple-text">
+                        Saya percaya bahwa kombinasi antara kode berkualitas tinggi dan desain modern mampu memberikan pengalaman terbaik bagi pengguna di berbagai platform.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="page-standard">
+        <div class="section-header reveal">
+            <div class="section-badge" style="margin: 0 auto 15px;"><i class="fa-solid fa-laptop-code"></i> Skill</div>
+            <h2 class="section-title">Keahlian Profesional</h2>
+            <p class="section-subtitle">Teknologi dan perangkat mutakhir yang saya kuasai untuk menciptakan karya terbaik.</p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card reveal">
+                <div class="skill-header">
+                    <div class="skill-icon" style="background: rgba(69, 209, 253, 0.15);">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="32" height="32" alt="Flutter">
+                    </div>
+                    <div class="skill-title-wrapper">
+                        <h3>Flutter & Dart</h3>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                </div>
+                <div class="skill-bar-container">
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-card reveal" style="transition-delay: 0.1s;">
+                <div class="skill-header">
+                    <div class="skill-icon" style="background: rgba(242, 78, 30, 0.15); color: #F24E1E;">
+                        <i class="fa-brands fa-figma"></i>
+                    </div>
+                    <div class="skill-title-wrapper">
+                        <h3>UI/UX Design</h3>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                </div>
+                <div class="skill-bar-container">
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-card reveal" style="transition-delay: 0.2s;">
+                <div class="skill-header">
+                    <div class="skill-icon" style="background: rgba(97, 218, 251, 0.15); color: #0284c7;">
+                        <i class="fa-brands fa-react"></i>
+                    </div>
+                    <div class="skill-title-wrapper">
+                        <h3>React / Next.js</h3>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                </div>
+                <div class="skill-bar-container">
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="75%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-card reveal" style="transition-delay: 0.3s;">
+                <div class="skill-header">
+                    <div class="skill-icon" style="background: rgba(234, 179, 8, 0.15); color: #ca8a04;">
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                    <div class="skill-title-wrapper">
+                        <h3>JavaScript (ES6+)</h3>
+                        <span class="skill-percentage">88%</span>
+                    </div>
+                </div>
+                <div class="skill-bar-container">
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="88%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="projects" class="page-standard">
+        <div class="section-header reveal">
+            <div class="section-badge" style="margin: 0 auto 15px;"><i class="fa-solid fa-briefcase"></i> Portfolio</div>
+            <h2 class="section-title">Proyek Pilihan</h2>
+            <p class="section-subtitle">Beberapa hasil karya terbaik yang telah saya selesaikan dengan standar kualitas tinggi.</p>
+        </div>
+
+        <div class="projects-grid">
+            
+            <div class="project-card reveal">
+                <div class="project-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="E-Commerce App" class="project-img">
+                    <div class="project-overlay">
+                        <a href="#" class="project-link-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">Mobile App • Flutter</span>
+                    <h3>E-Commerce Fashion Mobile</h3>
+                    <p>Aplikasi belanja pakaian dengan performa mulus dan integrasi pembayaran modern.</p>
+                </div>
+            </div>
+
+            
+            <div class="project-card reveal" style="transition-delay: 0.15s;">
+                <div class="project-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="SaaS Dashboard" class="project-img">
+                    <div class="project-overlay">
+                        <a href="#" class="project-link-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">Web App • React & Next.js</span>
+                    <h3>SaaS Analytics Dashboard</h3>
+                    <p>Dashboard analitik bisnis interaktif dengan visualisasi data real-time.</p>
+                </div>
+            </div>
+
+            
+            <div class="project-card reveal" style="transition-delay: 0.3s;">
+                <div class="project-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="UI/UX Design" class="project-img">
+                    <div class="project-overlay">
+                        <a href="#" class="project-link-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">UI/UX • Figma</span>
+                    <h3>Fintech Banking Redesign</h3>
+                    <p>Desain ulang antarmuka aplikasi perbankan digital agar lebih ramah pengguna.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="page-standard">
+        <div class="section-card-luxury reveal" style="text-align: center; max-width: 900px; margin: 0 auto;">
+            <div class="section-badge" style="margin: 0 auto 15px;"><i class="fa-solid fa-paper-plane"></i> Let's Connect</div>
+            <h2 class="section-title">Mari Berkolaborasi & Terhubung</h2>
+            <p class="section-subtitle" style="margin-bottom: 40px;">Punya proyek menarik atau ingin berdiskusi? Jangan ragu untuk menjangkau saya melalui kanal di bawah ini.</p>
+            
+            <div class="social-container">
+                
+                <a href="https://www.instagram.com/aptananta/" target="_blank" class="social-icon" data-tooltip="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                
+                <a href="https://github.com/YummyError" target="_blank" class="social-icon" data-tooltip="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                
+                <a href="https://example.com" target="_blank" class="social-icon" data-tooltip="Website">
+                    <i class="fa-solid fa-globe"></i>
+                </a>
+                
+                <a href="mailto:alana.rakhananta@gmail.com" class="social-icon" data-tooltip="Email Me">
+                    <i class="fa-regular fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Apta Nanta. Powered by Ave.</p>
+    </footer>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
