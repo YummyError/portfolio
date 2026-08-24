@@ -3,16 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Apta</title>
-    <link rel="icon" href="images/icon.png" type="image/png">
+    <title>Apta Profile</title>
+    
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    
     <div class="blob blob-1"></div>
     <div class="blob blob-2"></div>
+
     
     <nav>
         <div class="logo-container">
@@ -21,8 +23,8 @@
             </div>
             <div class="logo">Apta</div>
         </div>
-        <div class="nav-right">
-            <div class="nav-links">
+                <div class="nav-right">
+            <div class="nav-links" id="nav-menu">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#skills">Skill</a>
@@ -39,9 +41,14 @@
                     </div>
                 </label>
             </div>
+
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
         </div>
     </nav>
 
+    
     <header class="hero page-white" id="home">
         <div class="hero-content reveal">
             <div class="subtitle"><i class="fa-solid fa-sparkles"></i> Frontend & Mobile Developer</div>
@@ -82,6 +89,7 @@
         </div>
     </header>
 
+    
     <section id="about" class="page-standard">
         <div class="section-card-luxury reveal" style="max-width: 1100px;">
             <div class="about-grid-layout">
@@ -89,7 +97,7 @@
                     <img src="images/Apta_About.jpeg" alt="Tentang Saya" class="about-photo">
                 </div>
                 <div class="about-content-box">
-                    <div class="section-badge"><i class="fa-solid fa-user-shield"></i> About Me</div>
+                    <div class="section-badge"><i class="fa-solid fa-user-shield"></i> Mengenal Saya</div>
                     <h2 class="section-title" style="font-size: 2.3rem; margin-bottom: 15px;">Tentang Saya</h2>
                     <p class="about-simple-text" style="margin-bottom: 20px;">
                         Halo! Saya <strong>Apta Alana Rakhananta</strong>, seorang Frontend & Mobile Developer berdedikasi tinggi yang fokus menciptakan antarmuka digital bersih, intuitif, dan nyaman digunakan.
@@ -102,9 +110,10 @@
         </div>
     </section>
 
+    
     <section id="skills" class="page-standard">
         <div class="section-header reveal">
-            <div class="section-badge" style="margin: 0 auto 15px;"><i class="fa-solid fa-laptop-code"></i> Skill</div>
+            <div class="section-badge" style="margin: 0 auto 15px;"><i class="fa-solid fa-laptop-code"></i> Keahlian</div>
             <h2 class="section-title">Keahlian Profesional</h2>
             <p class="section-subtitle">Teknologi dan perangkat mutakhir yang saya kuasai untuk menciptakan karya terbaik.</p>
         </div>
@@ -183,7 +192,7 @@
     
     <section id="projects" class="page-standard">
         <div class="section-header reveal">
-            <div class="section-badge" style="margin: 0 auto 15px;"><i class="fa-solid fa-briefcase"></i> Portfolio</div>
+            <div class="section-badge" style="margin: 0 auto 15px;"><i class="fa-solid fa-briefcase"></i> Portofolio</div>
             <h2 class="section-title">Proyek Pilihan</h2>
             <p class="section-subtitle">Beberapa hasil karya terbaik yang telah saya selesaikan dengan standar kualitas tinggi.</p>
         </div>
@@ -245,11 +254,11 @@
             
             <div class="social-container">
                 
-                <a href="https://www.instagram.com/aptananta/" target="_blank" class="social-icon" data-tooltip="Instagram">
-                    <i class="fa-brands fa-instagram"></i>
+                <a href="https://linkedin.com" target="_blank" class="social-icon" data-tooltip="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
                 </a>
                 
-                <a href="https://github.com/YummyError" target="_blank" class="social-icon" data-tooltip="GitHub">
+                <a href="https://github.com" target="_blank" class="social-icon" data-tooltip="GitHub">
                     <i class="fa-brands fa-github"></i>
                 </a>
                 
@@ -257,7 +266,7 @@
                     <i class="fa-solid fa-globe"></i>
                 </a>
                 
-                <a href="mailto:alana.rakhananta@gmail.com" class="social-icon" data-tooltip="Email Me">
+                <a href="mailto:apta@example.com" class="social-icon" data-tooltip="Email Me">
                     <i class="fa-regular fa-envelope"></i>
                 </a>
             </div>
@@ -265,7 +274,7 @@
     </section>
 
     <footer>
-        <p>&copy; 2026 Apta Nanta. Powered by Ave.</p>
+        <p>&copy; 2026 Apta. Seluruh hak cipta dilindungi.</p>
     </footer>
 
     
