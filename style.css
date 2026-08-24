@@ -795,10 +795,11 @@ footer {
     }
 
     .hamburger {
-        display: block;
+        display: none !important;
     }
 
     .nav-links {
+        display: flex !important;
         position: fixed;
         top: 0;
         right: -100%;
